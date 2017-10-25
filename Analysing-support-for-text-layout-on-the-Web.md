@@ -22,7 +22,11 @@ Another recent development, which is still in the prototype stage, is [a matrix]
 
 For a number of languages we have piloted a simple format for describing what the gaps are, and their impact on users.  This is still very much an early attempt, and the data provided is not validated or even debated by local experts at this point. You can find these gap analysis reports by following the link on the language name, or by clicking on a cell that shows a feature needing attention.
 
+![ ](https://user-images.githubusercontent.com/4839211/32009586-67cf9b56-b9a7-11e7-8f1c-d8fb74a250aa.png)
+
 Across the top of the matrix are a set of feature types associated with text layout. This classification of features has been harmonised with other resources on the W3C International site. The feature names on the matrix link to sections in the [International text layout and typography index](https://w3c.github.io/typography/). This document provides links to requirements information, related specification fragments, and tests related to that feature.  It is intended to help developers of specifications and browser or ereader implementers to find information. The CSS specification will point to this document for information that is too detailed for the spec.
+
+![ ](https://user-images.githubusercontent.com/4839211/32009712-b9439780-b9a7-11e7-9beb-a392f81e70c5.png)
 
 In addition to the resources just mentioned, the layout index has links to github issues in W3C repositories.  There are separate links for requests for information, for issues raised against a spec, and for browser bugs.  For example, if you wanted to find out what information developers are currently seeking with regards to text decoration (under- or over lines, etc.) you simply click on [the link in that section](https://github.com/w3c/i18n-activity/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20label%3Atext-decoration%20label%3Atype-info-request). This takes you to a list of relevant github issues in the I18n Working Group's tracker. That list can be refined by language, if needed.
 
