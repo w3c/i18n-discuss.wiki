@@ -10,6 +10,8 @@ We will look at some of the things that are currently in progress or beginning, 
 
 A few years ago, a group of experts from the Japanese publishing industry came together with others at the W3C to produce a set of requirements for support of Japanese layout.  The resulting document, [Requirements for Japanese Text Layout](https://w3c.github.io/jlreq/), known as 'jlreq' and published in both English and Japanese, was a resounding success, and was even published in book form in Japan.
 
+![ ](https://user-images.githubusercontent.com/4839211/32010004-7ab64e8a-b9a8-11e7-8083-18bd576b5e58.png)
+
 Following the publication of jlreq, groups of other experts came together to work on similar documents for Hangul ([klreq](https://github.com/w3c/klreq/)), Simplified & Traditional Chinese ([clreq](https://github.com/w3c/clreq/)), Ethiopic ([elreq](https://github.com/w3c/elreq/)), Devanagari ([ilreq](https://github.com/w3c/ilreq/)), Arabic ([alreq](https://github.com/w3c/alreq/)), and Hebrew ([hlreq](https://github.com/w3c/hlreq/)). There are also embryonic developments related to Tibetan ([tlreq](https://github.com/w3c/tlreq/)) and Mongolian, and the Digital Publishing WG at the W3C is working on a ['Latin req'](http://w3c.github.io/dpub-pagination/) document.
 
 These efforts rely on voluntary contributions, and are all currently still in development. It doesn't help that the task of describing all the various aspects of layout for a writing system is a rather daunting prospect. Not only that, but even with jlreq we haven't really seen much more than adhoc activity in the logical next-steps of comparing the requirements to the current state of the specifications at the W3C or to what browsers support. (Although the recently established Advanced Publishing Lab in Tokyo intends to address this more directly for Japanese over the coming two years.) This extra effort needs to clearly identify gaps, and then prioritise features that need support, based on the pain that this creates for the local community.
@@ -35,6 +37,8 @@ In addition to the resources just mentioned, the layout index has links to githu
 Those issues can also be found from the [Text Layout Issue Tracker](http://w3c.github.io/i18n-activity/textlayout/), which also allows you to filter the results by type and by language. For example, to see what information is currently needed for chinese, click on [this link](http://w3c.github.io/i18n-activity/textlayout/?filter=type-info-request+han). The information is grouped according to the same feature types.
 
 Another recently added resource, the [Type Samples Repo](https://w3c.github.io/type-samples/), provides a place to store pictures or scans of text layout features in the wild. Again, you can filter the results by the standard feature types, by language, and by medium.
+
+![ ](https://user-images.githubusercontent.com/4839211/32010034-8e9c2bd6-b9a8-11e7-9805-d91e94b85d8d.png)
 
 The W3C has recently been looking for partners to help develop the work described above. We need experts to come forward from around the world to contribute their knowledge so that we can better understand, quantify and address the remaining work to support a Web for All. We are also looking for organizations would can contribute funding and resources to support an expansion of the internationalisation work.
 
