@@ -26,6 +26,8 @@ Across the top of the matrix are a set of feature types associated with text lay
 
 In addition to the resources just mentioned, the layout index has links to github issues in W3C repositories.  There are separate links for requests for information, for issues raised against a spec, and for browser bugs.  For example, if you wanted to find out what information developers are currently seeking with regards to text decoration (under- or over lines, etc.) you simply click on [the link in that section](https://github.com/w3c/i18n-activity/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20label%3Atext-decoration%20label%3Atype-info-request). This takes you to a list of relevant github issues in the I18n Working Group's tracker. That list can be refined by language, if needed.
 
+![ ](https://user-images.githubusercontent.com/4839211/32009085-edec263e-b9a5-11e7-908e-428bc0c91e47.png)
+
 Those issues can also be found from the [Text Layout Issue Tracker](http://w3c.github.io/i18n-activity/textlayout/), which also allows you to filter the results by type and by language. For example, to see what information is currently needed for chinese, click on [this link](http://w3c.github.io/i18n-activity/textlayout/?filter=type-info-request+han). The information is grouped according to the same feature types.
 
 Another recently added resource, the [Type Samples Repo](https://w3c.github.io/type-samples/), provides a place to store pictures or scans of text layout features in the wild. Again, you can filter the results by the standard feature types, by language, and by medium.
