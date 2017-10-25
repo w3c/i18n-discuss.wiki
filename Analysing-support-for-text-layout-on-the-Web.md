@@ -2,7 +2,7 @@ The primary mission of the W3C Internationalization work is to support the organ
 
 A particular area of interest and focus for the W3C is styling content in web pages and in Digital Publishing. Much of this can be addressed in CSS, but there are other technologies that also need to take such factors into account, such as Timed Text, WebVTT, SVG, XSLT, and to some extent markup models such as HTML, etc. It is particularly concerned with the mechanics of text, such as rules for line-breaking & justification, local approaches to expressing emphasis or decorating text, localising counter styles, supporting bidirectional text in markup, initial-letter styling, hyphenation, page layout, etc.
 
-This area is one where it is typically difficult to find information, especially in English, about user expectations. It is also an area where there may be some degree of fluidity, as people in many cultures are still trying to establish for themselves how their previous traditions translate into the world of Web pages. 
+This area is one where it is typically difficult to find information, especially in English, about user expectations. There are few experts actively involved in ensuring that these typographic mechanisms are well supported on the Web. It is also an area where there may be some degree of fluidity, as people in many cultures are still trying to establish for themselves how their previous traditions translate into the world of Web pages. 
 
 Recently the W3C has been making additional efforts to better understand and communicate to specification and browser developers what is known about how Web pages should be styled for the various writing systems and cultures around the world.
 
