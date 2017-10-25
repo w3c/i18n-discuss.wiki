@@ -36,7 +36,7 @@ Those issues can also be found from the [Text Layout Issue Tracker](http://w3c.g
 
 Another recently added resource, the [Type Samples Repo](https://w3c.github.io/type-samples/), provides a place to store pictures or scans of text layout features in the wild. Again, you can filter the results by the standard feature types, by language, and by medium.
 
-![ ](https://user-images.githubusercontent.com/4839211/32010034-8e9c2bd6-b9a8-11e7-9805-d91e94b85d8d.png)
+![ ](https://user-images.githubusercontent.com/4839211/32011060-92489b72-b9ab-11e7-9e74-b6819264fd69.png)
 
 The W3C has recently been looking for partners to help develop the work described above. We need experts to come forward from around the world to contribute their knowledge so that we can better understand, quantify and address the remaining work to support a Web for All. We are also looking for organizations would can contribute funding and resources to support an expansion of the internationalisation work.
 
