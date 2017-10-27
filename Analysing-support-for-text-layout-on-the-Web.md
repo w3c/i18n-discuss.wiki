@@ -42,6 +42,6 @@ The W3C has recently been looking for partners to help develop the work describe
 
 
 Related links:
-* [Next Steps for Japanese Script Support](https://www.w3.org/International/talks/1703-jleq/index.html) (also available in [Chinese](http://www.typeisbeautiful.com/2017/03/11613/)). Talk by r1a at a JEPA seminar in Tokyo, March 2017.
+* [Next Steps for Japanese Script Support](https://www.w3.org/International/talks/1703-jleq/index.html) (also available in [Chinese](http://www.typeisbeautiful.com/2017/03/11613/)). Talk by r12a at a JEPA seminar in Tokyo, March 2017.
 * [Comparative Analysis of W3C Text Layout Requirements]. Talk by Behnam Esfahbod at the Internationalization & Unicode Conference, October 2017.
 
