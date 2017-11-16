@@ -69,7 +69,7 @@ Another recently added resource, the [Type Samples Repo](https://w3c.github.io/t
 
 <figure align="center">
 <figcaption><em>Figure 6: An example of results from the type samples repository search.</em></figcaption>
-<p align="center"><a href="https://w3c.github.io/type-samples/"><img src="https://user-images.githubusercontent.com/4839211/32011060-92489b72-b9ab-11e7-9e74-b6819264fd69.png"/></a></p>
+<p align="center"><a href="https://w3c.github.io/type-samples/?feature=justification"><img src="https://user-images.githubusercontent.com/4839211/32011060-92489b72-b9ab-11e7-9e74-b6819264fd69.png"/></a></p>
 </figure>
 
 
