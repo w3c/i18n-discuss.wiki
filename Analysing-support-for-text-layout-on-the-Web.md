@@ -24,13 +24,13 @@ Following the publication of jlreq, groups of other experts came together to wor
 
 These efforts rely on voluntary contributions, and are all currently still in development. It doesn't help that the task of describing all the various aspects of layout for a writing system is a rather daunting prospect. Not only that, but even with jlreq we haven't really seen much more than adhoc activity when it comes to the logical next steps of comparing the requirements to the current state of the specifications at the W3C or to what browsers support. (Although the recently established Advanced Publishing Lab in Tokyo intends to address this more directly for Japanese over the coming two years.) This extra effort needs to clearly identify gaps, and then prioritise features that need support, based on the pain that this creates for the local community.
 
-Recently, we have been considering approaching the task of documenting the requirements somewhat differently. The idea is that it would be best to start with the gap analysis, rather than the soup-to-nuts requirements document.  The rationale is that this will focus work on the key areas of need, and provide a better sense of progress to move the work on.  The lreq document would still exist, but it would be added to as gaps are identified, in order to communicate what is needed to bridge that gap.  It is also proposed that the gap analysis work should be supported not just by documented requirements, but also by the development of tests to show where features are broken, and help implementers check that fixes are producing what is needed.
+Recently, we have been considering approaching the task of documenting the requirements somewhat differently. The idea is that it would be best to start with the gap analysis, rather than the soup-to-nuts requirements document.  The rationale is that this will focus work on the key areas of need, and provide a better sense of progress to move the work on.  The lreq document would still exist, but it would be added to as gaps are identified, in order to communicate what is needed to bridge that gap.  It is also proposed that the gap analysis work should be supported not just by documented requirements, but also by the development of tests – to show where features are broken, and help implementers check that fixes are producing what is needed.
 
 Another recent development, which is still in the prototype stage, is [a matrix](https://w3c.github.io/typography/gap-analysis/language-matrix.html) that shows where we stand on support for layout features for a range of languages (which we hope will expand as experts contribute data). The matrix uses colour-coding to show areas where work is needed, and how badly unsupported features affect the user's experience with the Web.
 
 <figure align="center">
 <figcaption><em>Figure 2: Partial view of the language matrix.</em></figcaption>
-<p align="center"><img src="https://user-images.githubusercontent.com/4839211/32007648-041142a4-b9a2-11e7-97d8-e557e8f1804e.png"/></p>
+<p align="center"><a href="https://w3c.github.io/typography/gap-analysis/language-matrix.html"><img src="https://user-images.githubusercontent.com/4839211/32007648-041142a4-b9a2-11e7-97d8-e557e8f1804e.png"/></a></p>
 </figure>
 
 
@@ -54,7 +54,7 @@ Across the top of the matrix are a set of feature types associated with text lay
 
 ## Issue tracking
 
-In addition to the resources just mentioned, the layout index has links to github issues in W3C repositories.  There are separate links for requests for information, for issues raised against a spec, and for browser bugs.  For example, if you wanted to find out what information developers are currently seeking with regards to text decoration (under- or over lines, etc.) you simply click on [the link in that section](https://github.com/w3c/i18n-activity/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20label%3Atext-decoration%20label%3Atype-info-request). This takes you to a list of relevant github issues in the I18n Working Group's tracker. That list can be refined by language, if needed.
+In addition to the resources just mentioned, the layout index has links to github issues in W3C repositories.  There are separate links for (a) requests for information, (b) issues raised against a spec, and (c) browser bugs.  For example, if you wanted to find out what information developers are currently seeking with regards to text decoration (under- or over lines, etc.) you simply click on [the link in that section](https://github.com/w3c/i18n-activity/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20label%3Atext-decoration%20label%3Atype-info-request). This takes you to a list of relevant github issues in the I18n Working Group's tracker. That list can be refined by language, if needed.
 
 <figure align="center">
 <figcaption><em>Figure 5: Some of the requests for information about how scripts work that can be found in the issue tracker.</em></figcaption>
