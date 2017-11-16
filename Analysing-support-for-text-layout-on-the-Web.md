@@ -6,11 +6,21 @@ This area is one where it is typically difficult to find information, especially
 
 Recently the W3C has been making additional efforts to better understand the needs of the various writing systems and cultures around the world, and communicate those to specification and browser developers. Let's look at some of the things that are currently in progress or beginning, as well as possible future directions.
 
+## Lreq documents
+
 A few years ago, a group of experts from the Japanese publishing industry came together with others at the W3C to produce a set of requirements for support of Japanese layout.  The resulting document, [Requirements for Japanese Text Layout](https://w3c.github.io/jlreq/), known as 'jlreq' and published in both English and Japanese, was a resounding success, and was even published in book form in Japan.
 
-![ ](https://user-images.githubusercontent.com/4839211/32010004-7ab64e8a-b9a8-11e7-8083-18bd576b5e58.png)
+<figure align="center">
+<figcaption><em>Figure 1: Pages from the Japanese layout requirements</em></figcaption>
+<p align="center"><img src="https://user-images.githubusercontent.com/4839211/32010004-7ab64e8a-b9a8-11e7-8083-18bd576b5e58.png"/></p>
+
+</figure>
+
+
 
 Following the publication of jlreq, groups of other experts came together to work on similar documents for Hangul ([klreq](https://github.com/w3c/klreq/)), Simplified & Traditional Chinese ([clreq](https://github.com/w3c/clreq/)), Ethiopic ([elreq](https://github.com/w3c/elreq/)), Devanagari ([ilreq](https://github.com/w3c/ilreq/)), Arabic ([alreq](https://github.com/w3c/alreq/)), and Hebrew ([hlreq](https://github.com/w3c/hlreq/)). There are also embryonic developments related to Tibetan ([tlreq](https://github.com/w3c/tlreq/)) and Mongolian, and the Digital Publishing WG at the W3C is working on a ['Latin req'](http://w3c.github.io/dpub-pagination/) document.
+
+## Gap analysis
 
 These efforts rely on voluntary contributions, and are all currently still in development. It doesn't help that the task of describing all the various aspects of layout for a writing system is a rather daunting prospect. Not only that, but even with jlreq we haven't really seen much more than adhoc activity when it comes to the logical next steps of comparing the requirements to the current state of the specifications at the W3C or to what browsers support. (Although the recently established Advanced Publishing Lab in Tokyo intends to address this more directly for Japanese over the coming two years.) This extra effort needs to clearly identify gaps, and then prioritise features that need support, based on the pain that this creates for the local community.
 
@@ -18,30 +28,58 @@ Recently, we have been considering approaching the task of documenting the requi
 
 Another recent development, which is still in the prototype stage, is [a matrix](https://w3c.github.io/typography/gap-analysis/language-matrix.html) that shows where we stand on support for layout features for a range of languages (which we hope will expand as experts contribute data). The matrix uses colour-coding to show areas where work is needed, and how badly unsupported features affect the user's experience with the Web.
 
-![ ](https://user-images.githubusercontent.com/4839211/32007648-041142a4-b9a2-11e7-97d8-e557e8f1804e.png)
+<figure align="center">
+<figcaption><em>Figure 2: Partial view of the language matrix.</em></figcaption>
+<p align="center"><img src="https://user-images.githubusercontent.com/4839211/32007648-041142a4-b9a2-11e7-97d8-e557e8f1804e.png"/></p>
+</figure>
+
 
 For a number of languages we have piloted a simple format for describing what the gaps are, and their impact on users.  This is still very much an early attempt, and the data provided is not validated or even debated by local experts at this point. You can find these gap analysis reports by following the link on the language name, or by clicking on a cell that shows a feature needing attention.
 
-![ ](https://user-images.githubusercontent.com/4839211/32009586-67cf9b56-b9a7-11e7-8f1c-d8fb74a250aa.png)
+<figure align="center">
+<figcaption><em>Figure 3: Part of a gap-analysis report for Amharic & Tigriña languages (Ethiopic script).</em></figcaption>
+<p align="center"><img src="https://user-images.githubusercontent.com/4839211/32009586-67cf9b56-b9a7-11e7-8f1c-d8fb74a250aa.png"/></p>
+</figure>
+
+
+## Text layout index
 
 Across the top of the matrix are a set of feature types associated with text layout. This classification of features has been harmonised with other resources on the W3C International site. The feature names on the matrix link to sections in the [International text layout and typography index](https://w3c.github.io/typography/). This document provides links to requirements information, related specification fragments, and tests related to that feature.  It is intended to help developers of specifications and browser or ereader implementers to find information. The CSS specification will point to this document for information that is too detailed for the spec.
 
-![ ](https://user-images.githubusercontent.com/4839211/32009712-b9439780-b9a7-11e7-9beb-a392f81e70c5.png)
+<figure align="center">
+<figcaption><em>Figure 4: A small section in the International text layout and typography index.</em></figcaption>
+<p align="center"><img src="https://user-images.githubusercontent.com/4839211/32009712-b9439780-b9a7-11e7-9beb-a392f81e70c5.png"/></p>
+
+</figure>
+
+## Issue tracking
 
 In addition to the resources just mentioned, the layout index has links to github issues in W3C repositories.  There are separate links for requests for information, for issues raised against a spec, and for browser bugs.  For example, if you wanted to find out what information developers are currently seeking with regards to text decoration (under- or over lines, etc.) you simply click on [the link in that section](https://github.com/w3c/i18n-activity/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20label%3Atext-decoration%20label%3Atype-info-request). This takes you to a list of relevant github issues in the I18n Working Group's tracker. That list can be refined by language, if needed.
 
-![ ](https://user-images.githubusercontent.com/4839211/32009085-edec263e-b9a5-11e7-908e-428bc0c91e47.png)
+<figure align="center">
+<figcaption><em>Figure 5: Some of the requests for information about how scripts work that can be found in the issue tracker.</em></figcaption>
+<p align="center"><img src="https://user-images.githubusercontent.com/4839211/32009085-edec263e-b9a5-11e7-908e-428bc0c91e47.png"/></p>
+</figure>
 
 Those issues can also be found from the [Text Layout Issue Tracker](http://w3c.github.io/i18n-activity/textlayout/), which also allows you to filter the results by type and by language. For example, to see what information is currently needed for chinese, click on [this link](http://w3c.github.io/i18n-activity/textlayout/?filter=type-info-request+han). The information is grouped according to the same feature types.
 
+## Type samples
+
 Another recently added resource, the [Type Samples Repo](https://w3c.github.io/type-samples/), provides a place to store pictures or scans of text layout features in the wild. Again, you can filter the results by the standard feature types, by language, and by medium.
 
-![ ](https://user-images.githubusercontent.com/4839211/32011060-92489b72-b9ab-11e7-9e74-b6819264fd69.png)
+<figure align="center">
+<figcaption><em>Figure 6: An example of results from the type samples repository search.</em></figcaption>
+<p align="center"><img src="https://user-images.githubusercontent.com/4839211/32011060-92489b72-b9ab-11e7-9e74-b6819264fd69.png"/></p>
+</figure>
+
+
+
+## Help us do more
 
 The W3C has recently been looking for partners to help develop the work described above. We need experts to come forward from around the world to contribute their knowledge so that we can better understand, quantify and address the remaining work to support a Web for All. We are also looking for organizations would can contribute funding and resources to support an expansion of the internationalisation work.
 
 
-Related links:
+## Related links
 * [Next Steps for Japanese Script Support](https://www.w3.org/International/talks/1703-jleq/index.html) (also available in [Chinese](http://www.typeisbeautiful.com/2017/03/11613/)). Talk by r12a at a JEPA seminar in Tokyo, March 2017.
 * [Comparative Analysis of W3C Text Layout Requirements](http://unicodeconference.com/presentations-41/S5T3-Esfahbod.pdf). Talk by Behnam Esfahbod at the Internationalization & Unicode Conference, October 2017.
 
