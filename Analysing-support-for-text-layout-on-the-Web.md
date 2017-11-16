@@ -12,7 +12,7 @@ A few years ago, a group of experts from the Japanese publishing industry came t
 
 <figure align="center">
 <figcaption><em>Figure 1: Pages from the Japanese layout requirements</em></figcaption>
-<p align="center"><img src="https://user-images.githubusercontent.com/4839211/32010004-7ab64e8a-b9a8-11e7-8083-18bd576b5e58.png"/></p>
+<p align="center"><a href="https://w3c.github.io/jlreq/"><img src="https://user-images.githubusercontent.com/4839211/32010004-7ab64e8a-b9a8-11e7-8083-18bd576b5e58.png"/></a></p>
 
 </figure>
 
