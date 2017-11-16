@@ -38,7 +38,7 @@ For a number of languages we have piloted a simple format for describing what th
 
 <figure align="center">
 <figcaption><em>Figure 3: Part of a gap-analysis report for Amharic & Tigriña languages (Ethiopic script).</em></figcaption>
-<p align="center"><img src="https://user-images.githubusercontent.com/4839211/32009586-67cf9b56-b9a7-11e7-8f1c-d8fb74a250aa.png"/></p>
+<p align="center"><a href="https://w3c.github.io/typography/gap-analysis/index?data=ethi"><img src="https://user-images.githubusercontent.com/4839211/32009586-67cf9b56-b9a7-11e7-8f1c-d8fb74a250aa.png"/></a></p>
 </figure>
 
 
@@ -48,7 +48,7 @@ Across the top of the matrix are a set of feature types associated with text lay
 
 <figure align="center">
 <figcaption><em>Figure 4: A small section in the International text layout and typography index.</em></figcaption>
-<p align="center"><img src="https://user-images.githubusercontent.com/4839211/32009712-b9439780-b9a7-11e7-9beb-a392f81e70c5.png"/></p>
+<p align="center"><a href="https://w3c.github.io/typography/"><img src="https://user-images.githubusercontent.com/4839211/32009712-b9439780-b9a7-11e7-9beb-a392f81e70c5.png"/></a></p>
 
 </figure>
 
@@ -58,7 +58,7 @@ In addition to the resources just mentioned, the layout index has links to githu
 
 <figure align="center">
 <figcaption><em>Figure 5: Some of the requests for information about how scripts work that can be found in the issue tracker.</em></figcaption>
-<p align="center"><img src="https://user-images.githubusercontent.com/4839211/32009085-edec263e-b9a5-11e7-908e-428bc0c91e47.png"/></p>
+<p align="center"><a href="http://w3c.github.io/i18n-activity/textlayout/"><img src="https://user-images.githubusercontent.com/4839211/32009085-edec263e-b9a5-11e7-908e-428bc0c91e47.png"/></a></p>
 </figure>
 
 Those issues can also be found from the [Text Layout Issue Tracker](http://w3c.github.io/i18n-activity/textlayout/), which also allows you to filter the results by type and by language. For example, to see what information is currently needed for chinese, click on [this link](http://w3c.github.io/i18n-activity/textlayout/?filter=type-info-request+han). The information is grouped according to the same feature types.
@@ -69,7 +69,7 @@ Another recently added resource, the [Type Samples Repo](https://w3c.github.io/t
 
 <figure align="center">
 <figcaption><em>Figure 6: An example of results from the type samples repository search.</em></figcaption>
-<p align="center"><img src="https://user-images.githubusercontent.com/4839211/32011060-92489b72-b9ab-11e7-9e74-b6819264fd69.png"/></p>
+<p align="center"><a href="https://w3c.github.io/type-samples/"><img src="https://user-images.githubusercontent.com/4839211/32011060-92489b72-b9ab-11e7-9e74-b6819264fd69.png"/></a></p>
 </figure>
 
 
