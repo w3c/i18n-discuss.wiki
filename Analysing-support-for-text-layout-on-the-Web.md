@@ -77,6 +77,11 @@ Another recently added resource, the [Type Samples Repo](https://w3c.github.io/t
 </figure>
 
 
+## International issue repository
+
+As an experiment, we set up [a repository on GitHub](https://github.com/w3c/i18n-issues) where people can log problems they are encountering when deploying or using the Web globally. This helps the W3C be more aware of the issues people are experiencing.  For example, someone could tell us that vertical text isn't working quite as expected, or that webfonts take up too much bandwidth for mobile users in developing countries, or that browsers need to recognise native calendars or time and date formats for a particular community. 
+
+
 
 ## Help us do more
 
