@@ -41,8 +41,8 @@ Another recent development, which is still in the prototype stage, is [a matrix]
 For a number of languages we have piloted a simple format for describing what the gaps are, and their impact on users.  This is still very much an early attempt, and the data provided is not validated or even debated by local experts at this point. You can find these gap analysis reports by following the link on the language name, or by clicking on a cell that shows a feature needing attention.
 
 <figure align="center">
-<figcaption><em>Figure 3: Part of a gap-analysis report for Amharic & Tigriña languages (Ethiopic script).</em></figcaption>
-<p align="center"><a href="https://w3c.github.io/typography/gap-analysis/index?data=ethi"><img src="https://user-images.githubusercontent.com/4839211/32009586-67cf9b56-b9a7-11e7-8f1c-d8fb74a250aa.png"/></a></p>
+<figcaption><em>Figure 3: An example of what part of a gap-analysis report for Japanese might look like.</em></figcaption>
+<p align="center"><a href="https://w3c.github.io/jlreq/gap-analysis/#ruby"><img src="https://user-images.githubusercontent.com/4839211/43772367-c6ae511c-9a39-11e8-9bb8-24b5ce9fc00a.png"/></a></p>
 </figure>
 
 
