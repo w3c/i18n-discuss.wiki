@@ -42,7 +42,7 @@ For a number of languages we have piloted a simple format for describing what th
 
 <figure align="center">
 <figcaption><em>Figure 3: An example of what part of a gap-analysis report for Japanese might look like.</em></figcaption>
-<p align="center"><a href="https://w3c.github.io/jlreq/gap-analysis/#ruby"><img src="https://user-images.githubusercontent.com/4839211/43772367-c6ae511c-9a39-11e8-9bb8-24b5ce9fc00a.png"/></a></p>
+<p align="center" ><a href="https://w3c.github.io/jlreq/gap-analysis/#ruby"><img src="https://user-images.githubusercontent.com/4839211/43772367-c6ae511c-9a39-11e8-9bb8-24b5ce9fc00a.png"/></a></p>
 </figure>
 
 
@@ -67,12 +67,24 @@ In addition to the resources just mentioned, the layout index has links to githu
 
 Those issues can also be found from the [Text Layout Issue Tracker](http://w3c.github.io/i18n-activity/textlayout/), which also allows you to filter the results by type and by language. For example, to see what information is currently needed for chinese, click on [this link](http://w3c.github.io/i18n-activity/textlayout/?filter=type-info-request+han). The information is grouped according to the same feature types.
 
+Various mailing lists belonging to the W3C Internationalization Interest Group receive notifications about GitHub activity.  For example, whenever a github issue is created, raised, added to, or closed in the <a href="https://github.com/w3c/sealreq/issues">Southeast Asian Layout</a> repository, the <a href="">public-i18n-sealreq</a> mailing list is notified via daily digests. The digest notifications not only capture activity in that repository, but also report changes to issues in the CSS, HTML, etc, repositories that have a `sealreq` label.
+
+<figure align="center">
+<figcaption><em>Figure 6: An example of how a daily notification digest might look. (The issue titles are links.)</em></figcaption>
+<p align="center"><img src="https://user-images.githubusercontent.com/4839211/43834680-df96e2de-9b06-11e8-9a3f-767f04cc45bb.png"/></p>
+</figure>
+
+
+
+
+
+
 ## Type samples
 
 Another recently added resource, the [Type Samples Repo](https://w3c.github.io/type-samples/), provides a place to store pictures or scans of text layout features in the wild. Again, you can filter the results by the standard feature types, by language, and by medium.
 
 <figure align="center">
-<figcaption><em>Figure 6: An example of results from the type samples repository search.</em></figcaption>
+<figcaption><em>Figure 7: An example of results from the type samples repository search.</em></figcaption>
 <p align="center"><a href="https://w3c.github.io/type-samples/?feature=justification"><img src="https://user-images.githubusercontent.com/4839211/32011060-92489b72-b9ab-11e7-9e74-b6819264fd69.png"/></a></p>
 </figure>
 
