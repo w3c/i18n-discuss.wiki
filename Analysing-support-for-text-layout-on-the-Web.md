@@ -96,7 +96,7 @@ As an experiment, we set up [a repository on GitHub](https://github.com/w3c/i18n
 
 ## Layout requirements groups
 
-Work on defining gap-analysis and requirements is carried out in a number of 'lreq' groups. See the [current list of groups](https://www.w3.org/International/layout). A typical group would have one or more chairs and meet regularly for teleconferences. Key contributors to the group's deliverables form a core.  They include document editors, but also those who regularly contribute time for review and discussion. 
+Work on defining gap-analysis and requirements is carried out in a number of 'lreq' groups. See the [current list of groups](https://www.w3.org/International/groups/#mission). A typical group would have one or more chairs and meet regularly for teleconferences. Key contributors to the group's deliverables form a core.  They include document editors, but also those who regularly contribute time for review and discussion. 
 
 Beyond that group lie any number of people who follow the work by subscribing to the notification emails and occasionally contributing comments to issues.  The W3C has made participation in these groups as easy as possible in an attempt to build networks of experts.  These people can be consulted when questions arise, or can comment on and track developments related to a particular script or group of scripts.
 
