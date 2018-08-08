@@ -94,6 +94,12 @@ Another recently added resource, the [Type Samples Repo](https://w3c.github.io/t
 As an experiment, we set up [a repository on GitHub](https://github.com/w3c/i18n-issues) where people can log problems they are encountering when deploying or using the Web globally. This helps the W3C be more aware of the issues people are experiencing.  For example, someone could tell us that vertical text isn't working quite as expected, or that webfonts take up too much bandwidth for mobile users in developing countries, or that browsers need to recognise native calendars or time and date formats for a particular community. 
 
 
+## Layout requirements groups
+
+Work on defining gap-analysis and requirements is carried out in a number of 'lreq' groups. See the [current list of groups](https://www.w3.org/International/layout). A typical group would have one or more chairs and meet regularly for teleconferences. Key contributors to the group's deliverables form a core.  They include document editors, but also those who regularly contribute time for review and discussion. 
+
+Beyond that group lie any number of people who follow the work by subscribing to the notification emails and occasionally contributing comments to issues.  The W3C has made participation in these groups as easy as possible in an attempt to build networks of experts.  These people can be consulted when questions arise, or can comment on and track developments related to a particular script or group of scripts.
+
 
 ## Help us do more
 
