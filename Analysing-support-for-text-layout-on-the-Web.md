@@ -80,12 +80,13 @@ The <a href="https://github.com/w3c/sealreq/">sealreq</a> (Southeast Asian) task
 
 ## Text layout index
 
-Across the top of the matrix are a set of feature types associated with text layout. This classification of features has been harmonised with other resources on the W3C International site. The feature names on the matrix link to sections in the [International text layout and typography index](https://w3c.github.io/typography/). This document provides links to requirements information, related specification fragments, and tests related to that feature.  It is intended to help developers of specifications and browser or ereader implementers to find information. The CSS specification will point to this document for information that is too detailed for the spec.
+As information is generated and stored in issue lists, gap-analysis documents, and layout requirements, it is important for developers of specifications and browser or ereader implementers to be able to find it.  This is where the [Text layout index](https://w3c.github.io/typography/) comes in.
+
+The structure of the index has been harmonised with the matrix and gap-analysis documents. The index provides links to requests for information, current discussions, requirements information, as well as specification fragments and tests related to a given feature.  The CSS specification will point to this document for information that is too detailed for the spec.
 
 <figure align="center">
 <figcaption><em>Figure 4: A small section in the International text layout and typography index.</em></figcaption>
 <p align="center"><a href="https://w3c.github.io/typography/"><img src="https://user-images.githubusercontent.com/4839211/32009712-b9439780-b9a7-11e7-9beb-a392f81e70c5.png"/></a></p>
-
 </figure>
 
 ## Issue tracking
