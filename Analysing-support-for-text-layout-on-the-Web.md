@@ -18,7 +18,7 @@ The matrix should allow us to get an overall idea of how well the Web is support
 
 <figure align="center">
 <figcaption><em>Figure 2: Partial view of the language matrix.</em></figcaption>
-<p align="center"><a href="https://w3c.github.io/typography/gap-analysis/language-matrix.html"><img src="https://user-images.githubusercontent.com/4839211/32007648-041142a4-b9a2-11e7-97d8-e557e8f1804e.png"/></a></p>
+<p align="center"><a href="https://w3c.github.io/typography/gap-analysis/language-matrix.html"><img src="https://user-images.githubusercontent.com/4839211/59295339-55cee800-8c7b-11e9-8aaa-9eb33531330f.png"/></a></p>
 </figure>
 
 
