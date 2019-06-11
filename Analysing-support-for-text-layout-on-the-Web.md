@@ -26,15 +26,6 @@ The matrix should allow us to get an overall idea of how well the Web is support
 
 We are bringing together linguistic experts into groups to raise issues, discuss them, and recommend improvements to Web-based and eBook support.  Groups may work on several levels, and move from one to the next.
 
-### Level 1: Expert networks
-
-The simplest type of group is the expert network. The goal is to significantly lower barriers to participation, and to significantly increase participation in W3C's work – especially from regions that have been under-represented in the past.
-
-The main problem we face at the moment is that experts don't know how to tell the W3C what problems exist for support of their language on the Web, and the W3C doesn't know how to contact people who can help when questions arise. This network of experts should help to reduce that problem.
-
-The <a href="https://github.com/w3c/sealreq/">sealreq</a> (Southeast Asian) task force was the trail blazer here. We started the group without editors, but just focused on discussion on GitHub issue lists. W3C staff capture the information that is coming out of that forum, and we have gap analysis documents in progress for Khmer, Lao, and Javanese.
-
-
 ## Level 2: Gap analysis
 
 Groups can move beyond level 1 by documenting the problems encountered for support of the Web for a given language or script.  Gap analyses are not focused on solutions – only on clarifying barriers to use. However, it provides important information for prioritising work on solutions. The aim is to 
@@ -42,7 +33,7 @@ Groups can move beyond level 1 by documenting the problems encountered for suppo
 The gap-analysis is done within a common framework, in order to figure out what we should be working on, focus on documenting key issues, and provide an increased sense of momentum for participants. Gap analyses are not focused on solutions – only on clarifying barriers to use. However, it provides important information for prioritising work on solutions.
 
 
-### Lreq documents
+## Layout requirements documents
 
 A few years ago, a group of experts from the Japanese publishing industry came together with others at the W3C to produce a set of requirements for support of Japanese layout.  The resulting document, [Requirements for Japanese Text Layout](https://w3c.github.io/jlreq/), known as 'jlreq' and published in both English and Japanese, was a resounding success, and was even published in book form in Japan.
 
@@ -77,6 +68,15 @@ There is a close correspondence between the structure of the language matrix and
 <figcaption><em>Figure 4: Clicking on a cell in the language matrix takes you to the gap analysis document for details.</em></figcaption>
 <p align="center"><img src="https://user-images.githubusercontent.com/4839211/59297765-ecea6e80-8c80-11e9-9ce7-e5dc901c69d8.jpg"/></p>
 </figure>
+
+
+## Expert networks
+
+The most fundamental aspect of this work involves bringing experts together to discuss the issues. The main problem we face at the moment is that experts don't know how to tell the W3C what problems exist for support of their language on the Web, and the W3C doesn't know how to contact people who can help when questions arise. 
+
+To address this problem we are aiming to create networks of experts, focused on particular writing systems or regions. Our goal is to significantly lower barriers to participation at the W3C, and to significantly increase participation in W3C's work – especially from regions that have been under-represented in the past.
+
+The <a href="https://github.com/w3c/sealreq/">sealreq</a> (Southeast Asian) task force was the trail blazer here. We started the group without editors, but just focused on discussion on GitHub issue lists. W3C staff capture the information that is coming out of that forum, and we have gap analysis documents in progress for Khmer, Lao, and Javanese.
 
 
 
