@@ -126,7 +126,7 @@ As an experiment, we set up [a repository on GitHub](https://github.com/w3c/i18n
 
 ## Layout requirements groups
 
-Work on defining gap-analysis and requirements is carried out in a number of 'lreq' groups. See the [current list of groups](https://www.w3.org/International/groups/#mission). Some groups are only expert networks, discussing issues on GitHub issue lists.  Others are principally working on gap analysis documents. Yet others are heavily focused on producing layout requirements documents. Groups can move between these categories, depending on the available resources.
+Work on defining gap-analysis and requirements is carried out in a number of 'lreq' groups. See the [current list of groups](https://www.w3.org/International/groups/#mission). Some groups are only expert networks, discussing issues on GitHub issue lists.  Others are principally working on gap analysis documents. Yet others are heavily focused on producing layout requirements documents. Groups can move between these categories, depending on the available contributors.
 
 A typical group producing documents would have one or more chairs and meet regularly for teleconferences. Key contributors to the group's deliverables form a core.  They include document editors, but also those who regularly contribute time for review and discussion. 
 
