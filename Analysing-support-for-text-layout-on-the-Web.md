@@ -28,8 +28,8 @@ The matrix should allow us to get an overall idea of how well the Web is support
 A few years ago, a group of experts from the Japanese publishing industry came together with others at the W3C to produce a set of requirements for support of Japanese layout.  The resulting document, [Requirements for Japanese Text Layout](https://w3c.github.io/jlreq/), known as 'jlreq' and published in both English and Japanese, was a resounding success, and was even published in book form in Japan.
 
 <figure align="center">
-<figcaption><em>Figure 1: Pages from the Japanese layout requirements</em></figcaption>
-<p align="center"><a href="https://user-images.githubusercontent.com/4839211/59295339-55cee800-8c7b-11e9-8aaa-9eb33531330f.png"/></a></p>
+<figcaption><em>Figure 2: Pages from the Japanese layout requirements</em></figcaption>
+<p align="center"><a href="https://w3c.github.io/jlreq/"><img src="https://user-images.githubusercontent.com/4839211/32010004-7ab64e8a-b9a8-11e7-8083-18bd576b5e58.png"/></a></p>
 </figure>
 
 Following the publication of jlreq, groups of other experts came together to work on similar documents for Hangul ([klreq](https://github.com/w3c/klreq/)), Simplified & Traditional Chinese ([clreq](https://github.com/w3c/clreq/)), Ethiopic ([elreq](https://github.com/w3c/elreq/)), Devanagari ([ilreq](https://github.com/w3c/ilreq/)), Arabic ([alreq](https://github.com/w3c/alreq/)), and Mongolian ([mlreq](https://github.com/w3c/mlreq/)). There are also embryonic developments related to Tibetan ([tlreq](https://github.com/w3c/tlreq/)) and Hebrew, and the Digital Publishing WG at the W3C is working on a ['Latin req'](http://w3c.github.io/dpub-pagination/) document.
