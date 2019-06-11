@@ -6,6 +6,22 @@ This area is one where it is typically difficult to find information, especially
 
 Recently the W3C has been making additional efforts to better understand the needs of the various writing systems and cultures around the world, and communicate those to specification and browser developers. Let's look at some of the things that are currently in progress or beginning, as well as possible future directions.
 
+## The Language Matrix
+
+The <a href="http://w3c.github.io/typography/gap-analysis/language-matrix">language matrix</a> is a recent innovation. We plan to use it as a heat map to show how well languages are supported on the Web. We started tracking around 80 languages, but are open to add others if there are experts available to provide the necessary information about them. 
+
+The columns of the matrix represent various typographic features that need to be supported by Web technologies in order for people to use the Web. The colours of the matrix show whether, for a given language, those features are well supported, need additional work for advance publications, need additional work for basic web use, or are problematic enough to make it difficult to use the Web in that language.
+
+At the time of writing this, 33 languages need work for advanced publishing; 27 need work for basic features, and 1 doesn't work well on the Web. However, 41% of the cells in the matrix carry question marks: indicating that we need to do some research in order to know the status for that feature.
+
+The matrix should allow us to get an overall idea of how well the Web is supported for local users around the world, and help identify and prioritise areas where work is needed.
+
+<figure align="center">
+<figcaption><em>Figure 2: Partial view of the language matrix.</em></figcaption>
+<p align="center"><a href="https://w3c.github.io/typography/gap-analysis/language-matrix.html"><img src="https://user-images.githubusercontent.com/4839211/32007648-041142a4-b9a2-11e7-97d8-e557e8f1804e.png"/></a></p>
+</figure>
+
+
 ## Lreq documents
 
 A few years ago, a group of experts from the Japanese publishing industry came together with others at the W3C to produce a set of requirements for support of Japanese layout.  The resulting document, [Requirements for Japanese Text Layout](https://w3c.github.io/jlreq/), known as 'jlreq' and published in both English and Japanese, was a resounding success, and was even published in book form in Japan.
