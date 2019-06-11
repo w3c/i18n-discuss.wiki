@@ -22,45 +22,64 @@ The matrix should allow us to get an overall idea of how well the Web is support
 </figure>
 
 
-## Lreq documents
+## Language enablement groups
+
+We are bringing together linguistic experts into groups to raise issues, discuss them, and recommend improvements to Web-based and eBook support.  Groups may work on several levels, and move from one to the next.
+
+### Level 1: Expert networks
+
+The simplest type of group is the expert network. The goal is to significantly lower barriers to participation, and to significantly increase participation in W3C's work – especially from regions that have been under-represented in the past.
+
+The main problem we face at the moment is that experts don't know how to tell the W3C what problems exist for support of their language on the Web, and the W3C doesn't know how to contact people who can help when questions arise. This network of experts should help to reduce that problem.
+
+The <a href="https://github.com/w3c/sealreq/">sealreq</a> (Southeast Asian) task force was the trail blazer here. We started the group without editors, but just focused on discussion on GitHub issue lists. W3C staff capture the information that is coming out of that forum, and we have gap analysis documents in progress for Khmer, Lao, and Javanese.
+
+
+## Level 2: Gap analysis
+
+Groups can move beyond level 1 by documenting the problems encountered for support of the Web for a given language or script.  Gap analyses are not focused on solutions – only on clarifying barriers to use. However, it provides important information for prioritising work on solutions. The aim is to 
+
+The gap-analysis is done within a common framework, in order to figure out what we should be working on, focus on documenting key issues, and provide an increased sense of momentum for participants. Gap analyses are not focused on solutions – only on clarifying barriers to use. However, it provides important information for prioritising work on solutions.
+
+
+### Lreq documents
 
 A few years ago, a group of experts from the Japanese publishing industry came together with others at the W3C to produce a set of requirements for support of Japanese layout.  The resulting document, [Requirements for Japanese Text Layout](https://w3c.github.io/jlreq/), known as 'jlreq' and published in both English and Japanese, was a resounding success, and was even published in book form in Japan.
 
 <figure align="center">
 <figcaption><em>Figure 1: Pages from the Japanese layout requirements</em></figcaption>
 <p align="center"><a href="https://user-images.githubusercontent.com/4839211/59295339-55cee800-8c7b-11e9-8aaa-9eb33531330f.png"/></a></p>
-
-
 </figure>
 
-
-
-Following the publication of jlreq, groups of other experts came together to work on similar documents for Hangul ([klreq](https://github.com/w3c/klreq/)), Simplified & Traditional Chinese ([clreq](https://github.com/w3c/clreq/)), Ethiopic ([elreq](https://github.com/w3c/elreq/)), Devanagari ([ilreq](https://github.com/w3c/ilreq/)), Arabic ([alreq](https://github.com/w3c/alreq/)), and Mongolian ([hlreq](https://github.com/w3c/mlreq/)). There are also embryonic developments related to Tibetan ([tlreq](https://github.com/w3c/tlreq/)) and Hebrew, and the Digital Publishing WG at the W3C is working on a ['Latin req'](http://w3c.github.io/dpub-pagination/) document.
+Following the publication of jlreq, groups of other experts came together to work on similar documents for Hangul ([klreq](https://github.com/w3c/klreq/)), Simplified & Traditional Chinese ([clreq](https://github.com/w3c/clreq/)), Ethiopic ([elreq](https://github.com/w3c/elreq/)), Devanagari ([ilreq](https://github.com/w3c/ilreq/)), Arabic ([alreq](https://github.com/w3c/alreq/)), and Mongolian ([mlreq](https://github.com/w3c/mlreq/)). There are also embryonic developments related to Tibetan ([tlreq](https://github.com/w3c/tlreq/)) and Hebrew, and the Digital Publishing WG at the W3C is working on a ['Latin req'](http://w3c.github.io/dpub-pagination/) document.
 
 It is important to note that an lreq document only describes what you are expected to _see_ when reading text, and not what applications or authors are expected to _do_. By describing only how a writing system appears to users, the document avoids becoming out of date. Information that describes specific technologies (such as CSS) related to a writing system, or that describes how current browsers or e-readers handle the writing system, belongs in a separate place. Which brings us to...
 
+
 ## Gap analysis
 
-These efforts rely on voluntary contributions, and are all currently still in development. It doesn't help that the task of describing all the various aspects of layout for a writing system is a rather daunting prospect. Not only that, but even with jlreq we haven't really seen much more than adhoc activity when it comes to the logical next steps of comparing the requirements to the current state of the specifications at the W3C or to what browsers support. (Although the recently established Advanced Publishing Lab in Tokyo intends to address this more directly for Japanese over the coming two years.) This extra effort needs to clearly identify gaps, and then prioritise features that need support, based on the pain that this creates for the local community.
+Writing the lreq docs is hard, and we were finding that the crucial step of matching the requirements to reality was really only taking place via adhoc means, if at all. We wanted a quicker way to start the analysis and resolution of gaps.
 
-Recently, we have been considering approaching the task of documenting the requirements somewhat differently. The idea is that it would be best to start with the gap analysis, rather than the open-ended requirements document.  The rationale is that this will focus work on the key areas of need, and provide a better sense of progress to move the work on.  The lreq document would still exist, but it would be added to as gaps are identified, in order to communicate what is needed to bridge that gap.  Gap analysis work should also be supported by small tests or screenshots – to show where features are broken, and help implementers check that fixes are producing what is needed. (See [Setting up a Gap Analysis Project](https://github.com/w3c/typography/wiki/Setting-up-a-Gap-Analysis-Project) for more information.)
+To address this, we developed a gap-analysis framework, which helps figure out what we should be working on, helps focus on documenting key issues, and provides an increased sense of momentum for participants. 
 
-The document containing the gap analysis information is expected to prompt changes to W3C technologies or to browser and e-readers. It therefore needs to contain quite specific information, and parts of that information will hopefully be obsoleted and updated as time goes by and issues are addressed.
-
-Another recent development, which is still in the prototype stage, is [a matrix](https://w3c.github.io/typography/gap-analysis/language-matrix.html) that shows where we stand on support for layout features for a range of languages (which we hope will expand as experts contribute data). The matrix uses colour-coding to show areas where work is needed, and to what extent unsupported features affect the user's experience with the Web.
-
-<figure align="center">
-<figcaption><em>Figure 2: Partial view of the language matrix.</em></figcaption>
-<p align="center"><a href="https://w3c.github.io/typography/gap-analysis/language-matrix.html"><img src="https://user-images.githubusercontent.com/4839211/32007648-041142a4-b9a2-11e7-97d8-e557e8f1804e.png"/></a></p>
-</figure>
-
-
-For a number of languages we have piloted a simple format for describing what the gaps are, and their impact on users.  This is still very much an early attempt, and the data provided is not validated or even debated by local experts at this point. You can find these gap analysis reports by following the link on the language name, or by clicking on a cell that shows a feature needing attention.
+Gap analysis documents are not focused on solutions – only on clarifying barriers to use. They also provide important information for prioritising work on solutions, based on the pain they create for the local community. They contain quite specific information, and parts of that information will hopefully be obsoleted and updated as time goes by and issues are addressed. (See [Setting up a Gap Analysis Project](https://github.com/w3c/typography/wiki/Setting-up-a-Gap-Analysis-Project) for more information.)
 
 <figure align="center">
 <figcaption><em>Figure 3: An example of what part of a gap-analysis report for Japanese might look like.</em></figcaption>
-<p align="center" ><a href="https://w3c.github.io/jlreq/gap-analysis/#ruby"><img src="https://user-images.githubusercontent.com/4839211/43772367-c6ae511c-9a39-11e8-9bb8-24b5ce9fc00a.png"/></a></p>
+<p align="center" ><a href="https://w3c.github.io/jlreq/gap-analysis/#ruby"><img src="https://user-images.githubusercontent.com/4839211/59297307-e9a2b300-8c7f-11e9-84ea-e874c5afcd05.png"/></a></p>
 </figure>
+
+The priority is documenting the gaps, but a group may build an lreq document at the same time, added to as gaps are identified, in order to communicate what is needed to bridge that gap.  Gap analysis work should also be supported by small tests or screenshots – to show where features are broken, and help implementers check that fixes are producing what is needed.
+
+There is a close correspondence between the structure of the language matrix and the gap-analysis documents, so that you can link between them.
+
+<figure align="center">
+<figcaption><em>Figure 4: Clicking on a cell in the language matrix takes you to the gap analysis document for details.</em></figcaption>
+<p align="center"><img src="https://user-images.githubusercontent.com/4839211/59297765-ecea6e80-8c80-11e9-9ce7-e5dc901c69d8.jpg"/></p>
+</figure>
+
+
+
 
 
 ## Text layout index
