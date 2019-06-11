@@ -22,16 +22,6 @@ The matrix should allow us to get an overall idea of how well the Web is support
 </figure>
 
 
-## Language enablement groups
-
-We are bringing together linguistic experts into groups to raise issues, discuss them, and recommend improvements to Web-based and eBook support.  Groups may work on several levels, and move from one to the next.
-
-## Level 2: Gap analysis
-
-Groups can move beyond level 1 by documenting the problems encountered for support of the Web for a given language or script.  Gap analyses are not focused on solutions – only on clarifying barriers to use. However, it provides important information for prioritising work on solutions. The aim is to 
-
-The gap-analysis is done within a common framework, in order to figure out what we should be working on, focus on documenting key issues, and provide an increased sense of momentum for participants. Gap analyses are not focused on solutions – only on clarifying barriers to use. However, it provides important information for prioritising work on solutions.
-
 
 ## Layout requirements documents
 
@@ -78,6 +68,10 @@ To address this problem we are aiming to create networks of experts, focused on 
 
 The <a href="https://github.com/w3c/sealreq/">sealreq</a> (Southeast Asian) task force was the trail blazer here. We started the group without editors, but just focused on discussion on GitHub issue lists. W3C staff capture the information that is coming out of that forum, and we have gap analysis documents in progress for Khmer, Lao, and Javanese.
 
+<figure align="center">
+<figcaption><em>Figure 5: The GitHub repository and issue list for the Sealreq group.</em></figcaption>
+<p align="center"><a href="https://github.com/w3c/sealreq/"><img src="https://user-images.githubusercontent.com/4839211/59298353-4901c280-8c82-11e9-980d-52f7e53572c4.jpg"/></a></p>
+</figure>
 
 
 
