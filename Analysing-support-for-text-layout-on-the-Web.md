@@ -85,7 +85,7 @@ As information is generated and stored in issue lists, gap-analysis documents, a
 The structure of the index has been harmonised with the matrix and gap-analysis documents. The index provides links to requests for information, current discussions, requirements information, as well as specification fragments and tests related to a given feature.  The CSS specification will point to this document for information that is too detailed for the spec.
 
 <figure align="center">
-<figcaption><em>Figure 4: A small section in the International text layout and typography index.</em></figcaption>
+<figcaption><em>Figure 6: A small section in the International text layout and typography index.</em></figcaption>
 <p align="center"><a href="https://w3c.github.io/typography/"><img src="https://user-images.githubusercontent.com/4839211/32009712-b9439780-b9a7-11e7-9beb-a392f81e70c5.png"/></a></p>
 </figure>
 
@@ -94,7 +94,7 @@ The structure of the index has been harmonised with the matrix and gap-analysis 
 In addition to the resources just mentioned, the layout index has links to github issues in W3C repositories.  There are separate links for (a) requests for information, (b) issues raised against a spec, and (c) browser bugs.  For example, if you wanted to find out what information developers are currently seeking with regards to text decoration (under- or over lines, etc.) you simply click on [the link in that section](https://github.com/w3c/i18n-activity/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20label%3Atext-decoration%20label%3Atype-info-request). This takes you to a list of relevant github issues in the I18n Working Group's tracker. That list can be refined by language, if needed.
 
 <figure align="center">
-<figcaption><em>Figure 5: Some of the requests for information about how scripts work that can be found in the issue tracker.</em></figcaption>
+<figcaption><em>Figure 7: Some of the requests for information about how scripts work that can be found in the issue tracker.</em></figcaption>
 <p align="center"><a href="http://w3c.github.io/i18n-activity/textlayout/"><img src="https://user-images.githubusercontent.com/4839211/32009085-edec263e-b9a5-11e7-908e-428bc0c91e47.png"/></a></p>
 </figure>
 
@@ -103,7 +103,7 @@ Those issues can also be found from the [Text Layout Issue Tracker](http://w3c.g
 Various mailing lists belonging to the W3C Internationalization Interest Group receive notifications about GitHub activity.  For example, whenever a github issue is created, raised, added to, or closed in the <a href="https://github.com/w3c/sealreq/issues">Southeast Asian Layout</a> repository, the <a href="https://lists.w3.org/Archives/Public/public-i18n-sea/">public-i18n-sealreq</a> mailing list is notified via daily digests. The digest notifications not only capture activity in that repository, but also report changes to issues in the CSS, HTML, etc, repositories that have a `sealreq` label.
 
 <figure align="center">
-<figcaption><em>Figure 6: An example of how a daily notification digest might look. (The issue titles are links.)</em></figcaption>
+<figcaption><em>Figure 8: An example of how a daily notification digest might look. (The issue titles are links.)</em></figcaption>
 <p align="center"><img src="https://user-images.githubusercontent.com/4839211/43834680-df96e2de-9b06-11e8-9a3f-767f04cc45bb.png"/></p>
 </figure>
 
@@ -117,7 +117,7 @@ Various mailing lists belonging to the W3C Internationalization Interest Group r
 Another recently added resource, the [Type Samples Repo](https://w3c.github.io/type-samples/), provides a place to store pictures or scans of text layout features in the wild. Again, you can filter the results by the standard feature types, by language, and by medium.
 
 <figure align="center">
-<figcaption><em>Figure 7: An example of results from the type samples repository search.</em></figcaption>
+<figcaption><em>Figure 9: An example of results from the type samples repository search.</em></figcaption>
 <p align="center"><a href="https://w3c.github.io/type-samples/?feature=justification"><img src="https://user-images.githubusercontent.com/4839211/32011060-92489b72-b9ab-11e7-9e74-b6819264fd69.png"/></a></p>
 </figure>
 
