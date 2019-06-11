@@ -126,9 +126,11 @@ As an experiment, we set up [a repository on GitHub](https://github.com/w3c/i18n
 
 ## Layout requirements groups
 
-Work on defining gap-analysis and requirements is carried out in a number of 'lreq' groups. See the [current list of groups](https://www.w3.org/International/groups/#mission). A typical group would have one or more chairs and meet regularly for teleconferences. Key contributors to the group's deliverables form a core.  They include document editors, but also those who regularly contribute time for review and discussion. 
+Work on defining gap-analysis and requirements is carried out in a number of 'lreq' groups. See the [current list of groups](https://www.w3.org/International/groups/#mission). Some groups are only expert networks, discussing issues on GitHub issue lists.  Others are principally working on gap analysis documents. Yet others are heavily focused on producing layout requirements documents. Groups can move between these categories, depending on the available resources.
 
-Beyond that group lie any number of people who follow the work by subscribing to the notification emails and occasionally contributing comments to issues.  The W3C has made participation in these groups as easy as possible in an attempt to build networks of experts.  These people can be consulted when questions arise, or can comment on and track developments related to a particular script or group of scripts.
+A typical group producing documents would have one or more chairs and meet regularly for teleconferences. Key contributors to the group's deliverables form a core.  They include document editors, but also those who regularly contribute time for review and discussion. 
+
+Beyond that group lie any number of people who follow the work by subscribing to the notification emails and occasionally contributing comments to issues.  The W3C has made participation in these groups as easy as possible.  These people can  comment on and track developments related to a particular script or group of scripts.
 
 
 ## Help us do more
@@ -142,3 +144,4 @@ The W3C has recently been looking for partners to help develop the work describe
 * [Setting up a Gap Analysis Project](https://github.com/w3c/typography/wiki/Setting-up-a-Gap-Analysis-Project)
 * [Internationalization support on the Web (language matrix)](https://w3c.github.io/typography/gap-analysis/language-matrix.html)
 * [Overview of language enablement work in progress](https://www.w3.org/International/layout)
+* [Making the World Wide Web worldwide](https://www.w3.org/International/talks/1810-paris/) (Paris Web presentation, Paris, France, October 2018)
