@@ -141,10 +141,13 @@ Beyond that group lie any number of people who follow the work by subscribing to
 The W3C has recently been looking for partners to help develop the work described above. We need experts to come forward from around the world to contribute their knowledge so that we can better understand, quantify and address the remaining work to support a Web for All. We are also looking for organizations would can contribute funding and resources to support an expansion of the internationalisation work.
 
 
-## Related links
-* [Next Steps for Japanese Script Support](https://www.w3.org/International/talks/1703-jleq/index.html) (also available in [Chinese](http://www.typeisbeautiful.com/2017/03/11613/)). Talk by r12a at a JEPA seminar in Tokyo, March 2017.
-* [Comparative Analysis of W3C Text Layout Requirements](http://unicodeconference.com/presentations-41/S5T3-Esfahbod.pdf). Talk by Behnam Esfahbod at the Internationalization & Unicode Conference, October 2017.
+## Further reading
+* [How to contribute to an Language Enablement group](https://w3c.github.io/i18n-activity/guidelines/le-participation)
 * [Setting up a Gap Analysis Project](https://github.com/w3c/typography/wiki/Setting-up-a-Gap-Analysis-Project)
 * [Internationalization support on the Web (language matrix)](https://w3c.github.io/typography/gap-analysis/language-matrix.html)
 * [Overview of language enablement work in progress](https://www.w3.org/International/layout)
+
+## Related links
+* [Next Steps for Japanese Script Support](https://www.w3.org/International/talks/1703-jleq/index.html) (also available in [Chinese](http://www.typeisbeautiful.com/2017/03/11613/)). Talk by r12a at a JEPA seminar in Tokyo, March 2017.
+* [Comparative Analysis of W3C Text Layout Requirements](http://unicodeconference.com/presentations-41/S5T3-Esfahbod.pdf). Talk by Behnam Esfahbod at the Internationalization & Unicode Conference, October 2017.
 * [Making the World Wide Web worldwide](https://www.w3.org/International/talks/1810-paris/) (Paris Web presentation, Paris, France, October 2018)
