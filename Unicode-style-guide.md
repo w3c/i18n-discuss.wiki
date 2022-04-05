@@ -13,6 +13,22 @@ This style guide will initially focus on providing target markup for data extrac
 ## Structural markup
 
 
+### Sections & headings
+
+The main body is divided into sections, for each of which a heading is provided. Each `<section>` tag has an id. An id is not needed for the heading. The id can be anything unique, but it is helpful to have one that briefly indicates the content of the section, since the id will be used as a placeholder to point back to the section in other parts of the text: informative ids make it easier to ensure that the links are correct. Id's should use underscores or camelCase rather than hyphens to separate words: this makes it easier to pick up the id when copying to a link elsewhere.
+
+The heading tag reflects the level of the section (ie. use h2 or h3 tags, etc. that show an explicit level). This helps for autogenerating the TOC, for checking structure, and for display in some editing environments.
+
+Example:
+```
+<section id="my_section_id">
+<h2>My_header_goes_here</h2>
+...
+</section>
+```
+
+
+
 ### Figures
 
 Figures are wrapped in `<figure>` tags and each tag has an id which begins with "fig_".  Ids should use underscores or camel case after the initial part – this is to make it easy to pick up an id when you want to copy it to a place that points back to the figure.
