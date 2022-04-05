@@ -8,7 +8,7 @@ This style guide will initially focus on providing target markup for data extrac
 
 ### Pointing to sections
 
-The following is an example of markup that points to a section elsewhere in the document.
+The following is an example of markup that points to a section elsewhere in the document. The page name is not needed if the section is on the same page.
 
 ```
 ... this custom is not very prevalent today. (See <a class="secref">page_name.html#h_arabic</a>.)
@@ -22,10 +22,10 @@ JavaScript scripting automatically finds all these items and fills them with lin
 
 ### Pointing to figures
 
-The following is an example of markup that points to a figure elsewhere in the document.
+The following is an example of markup that points to a figure elsewhere in the document. The page name is not needed if the figure is on the same page.
 
 ```
-<a class="figref">page_name.html#h_arabic</a> shows the characters in the order in which ...
+<a class="figref">page_name.html#fig_arabic</a> shows the characters in the order in which ...
 ```
 
 JavaScript scripting automatically finds all these items and fills them with link text, such as the following:
