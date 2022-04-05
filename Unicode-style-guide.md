@@ -13,6 +13,26 @@ This style guide will initially focus on providing target markup for data extrac
 ## Structural markup
 
 
+### Chapter start
+
+Each page of the main text begins with the following markup (actual text to be replaced as appropriate).
+
+```
+<div class="chapterNumber" id="id_here">Chapter 13</div>
+
+<h1 class="title" id="id_here">South and Central Asia-II</h1>
+
+<div class="chapterSubtitle" id="id_here">Other Modern Scripts</div>
+
+<p id="id_here">This chapter describes the following other modern scripts in South and Central Asia:</p>
+
+<ul id="toc"></ul>
+```
+
+The #toc list is automatically filled by a JavaScript function that harvests the h2 headings and lists links to them in 3 columns. The number of columns is set in the CSS.
+
+
+
 ### Sections & headings
 
 The main body is divided into sections, for each of which a heading is provided. Each `<section>` tag has an id. An id is not needed for the heading. The id can be anything unique, but it is helpful to have one that briefly indicates the content of the section, since the id will be used as a placeholder to point back to the section in other parts of the text: informative ids make it easier to ensure that the links are correct. Id's should use underscores or camelCase rather than hyphens to separate words: this makes it easier to pick up the id when copying to a link elsewhere.
