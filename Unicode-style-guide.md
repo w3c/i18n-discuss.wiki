@@ -6,7 +6,31 @@ This style guide will initially focus on providing target markup for data extrac
 
 ## Inline markup
 
+### Pointing to sections
 
+The following is an example of markup that points to a section elsewhere in the document.
+
+```
+... this custom is not very prevalent today. (See <a class="secref">page_name.html#h_arabic</a>.)
+```
+
+JavaScript scripting automatically finds all these items and fills them with link text, such as the following:
+
+**... this custom is not very prevalent today. (See Section 9.2, Arabic.)**
+
+
+
+### Pointing to figures
+
+The following is an example of markup that points to a figure elsewhere in the document.
+
+```
+<a class="figref">page_name.html#h_arabic</a> shows the characters in the order in which ...
+```
+
+JavaScript scripting automatically finds all these items and fills them with link text, such as the following:
+
+**Figure 13-1 shows the characters in the order in which ...**
 
 
 
@@ -39,13 +63,17 @@ The main body is divided into sections, for each of which a heading is provided.
 
 The heading tag reflects the level of the section (ie. use h2 or h3 tags, etc. that show an explicit level). This helps for autogenerating the TOC, for checking structure, and for display in some editing environments.
 
-Example:
+Example of level 2 heading:
 ```
 <section id="my_section_id">
 <h2>My_header_goes_here</h2>
+<div class="subhead" id="id_here">Sinhala: U+0D80–U+0DFF</div>
 ...
 </section>
 ```
+
+Level 2 headings (h2) are immediately followed by a div that gives code point range information (an example is shown above). Other headings are not followed by this.
+
 
 
 
