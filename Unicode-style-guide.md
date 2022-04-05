@@ -84,7 +84,8 @@ Figures are wrapped in `<figure>` tags and each tag has an id which begins with 
 Figures usually have a caption, contained in `<figcaption>` tags. The caption appears before the body of the figure (although the dispayed location can be changed by the CSS).  No id is necessary. No figure numbering appears in the caption – numbering will be applied (and updated) automatically by the CSS.
 
 Example:
-```<figure id="fig_my_figure">
+```
+<figure id="fig_my_figure">
 <figcaption>Caption_goes_here</figcaption>
 Body_of_the_figure_here
 </figure>
