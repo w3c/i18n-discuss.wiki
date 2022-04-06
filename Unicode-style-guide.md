@@ -34,16 +34,29 @@ The main body is divided into sections, for each of which a heading is provided.
 
 The heading tag reflects the level of the section (ie. use h2 or h3 tags, etc. that show an explicit level). This helps for autogenerating the TOC, for checking structure, and for display in some editing environments.
 
-Example of level 2 heading:
+Example of 2 and 3 headings:
 ```
 <section id="my_section_id">
 <h2>My_header_goes_here</h2>
-<div class="subhead" id="id_here">Sinhala: U+0D80–U+0DFF</div>
+
+<section id="id_here">
+<h3 id="id_here">Myanmar: U+1000–U+109F</h3>
 ...
+</section>
+
+<section id="id_here">
+<h3 id="id_here">Myanmar Extended-A: U+AA60–U+AA7F</h3>
+...
+</section>
+
+<section id="id_here">
+<h3 id="id_here">Khamti Shan</h3>
+...
+</section>
 </section>
 ```
 
-Level 2 headings (h2) are immediately followed by a div that gives code point range information (an example is shown above). Other headings are not followed by this.
+Suggestion: It's a little easier to find your way around the source text if you leave 5-6 blank lines before the start of each section.
 
 
 
