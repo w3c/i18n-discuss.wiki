@@ -4,35 +4,6 @@ The aim is to create HTML markup that is as simple and semantic as possible.  Al
 
 This style guide will initially focus on providing target markup for data extracted into HTML from FrameMaker.  There will be a companion wiki page that provides a script for converting the extracted markup to a form that conforms with the style guide.  This guide won't initially address boilerplate text such as headers and footers, and the finalisation of figures and tables will be a separate project. The style guide will also be complemented by a style sheet and some small Javascript function (for things like generating a TOC).
 
-## Inline markup
-
-### Pointing to sections
-
-The following is an example of markup that points to a section elsewhere in the document. The page name is not needed if the section is on the same page.
-
-```
-... this custom is not very prevalent today. (See <a class="secref">page_name.html#h_arabic</a>.)
-```
-
-JavaScript scripting automatically finds all these items and fills them with link text, such as the following:
-
-**... this custom is not very prevalent today. (See Section 9.2, Arabic.)**
-
-
-
-### Pointing to figures
-
-The following is an example of markup that points to a figure elsewhere in the document. The page name is not needed if the figure is on the same page.
-
-```
-<a class="figref">page_name.html#fig_arabic</a> shows the characters in the order in which ...
-```
-
-JavaScript scripting automatically finds all these items and fills them with link text, such as the following:
-
-**Figure 13-1 shows the characters in the order in which ...**
-
-
 
 ## Structural markup
 
@@ -50,7 +21,7 @@ Each page of the main text begins with the following markup (actual text to be r
 
 <p id="id_here">This chapter describes the following other modern scripts in South and Central Asia:</p>
 
-<ul id="toc"></ul>
+<ul id="chapterTOC"></ul>
 ```
 
 The #toc list is automatically filled by a JavaScript function that harvests the h2 headings and lists links to them in 3 columns. The number of columns is set in the CSS.
@@ -90,3 +61,37 @@ Example:
 Body_of_the_figure_here
 </figure>
 ```
+
+
+
+
+## Inline markup
+
+### Pointing to sections
+
+The following is an example of markup that points to a section elsewhere in the document. The page name is not needed if the section is on the same page.
+
+```
+... this custom is not very prevalent today. (See <a class="secref">page_name.html#h_arabic</a>.)
+```
+
+JavaScript scripting automatically finds all these items and fills them with link text, such as the following:
+
+**... this custom is not very prevalent today. (See Section 9.2, Arabic.)**
+
+
+
+### Pointing to figures
+
+The following is an example of markup that points to a figure elsewhere in the document. The page name is not needed if the figure is on the same page.
+
+```
+<a class="figref">page_name.html#fig_arabic</a> shows the characters in the order in which ...
+```
+
+JavaScript scripting automatically finds all these items and fills them with link text, such as the following:
+
+**Figure 13-1 shows the characters in the order in which ...**
+
+
+
