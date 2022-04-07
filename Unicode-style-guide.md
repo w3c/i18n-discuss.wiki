@@ -111,4 +111,16 @@ JavaScript scripting automatically finds all these items and fills them with lin
 **Figure 13-1 shows the characters in the order in which ...**
 
 
+### Abbreviations & acronyms
+
+Use the `abbr` element for both of these. Spell out the full form in the `title` attribute.
+
+
+### Marking changes
+
+To show changes to the text use `ins` and `del`. However, remember that if you do commits carefully, such markup is not needed. People will be able to see the changes by looking at the diff for the commit on the Github site.
+
+If you are making a large number of formatting changes to a page (such as removing end of line spaces) you should commit those changes separately from any substantive changes.  This is because they will obscure the important changes in the diff.
+
+
 
