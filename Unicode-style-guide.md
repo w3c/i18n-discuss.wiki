@@ -123,4 +123,33 @@ To show changes to the text use `ins` and `del`. However, remember that if you d
 If you are making a large number of formatting changes to a page (such as removing end of line spaces) you should commit those changes separately from any substantive changes.  This is because they will obscure the important changes in the diff.
 
 
+### Other inline markup
+
+No presentational elements (such as `<font>` tags or using tables for layout) should be used.  Keep the markup as simple and semantic as possible, and do all the presentational stuff in the CSS style sheet.
+
+The following markup is recommended for English pages.
+
+#### Emphasis (general)
+`<em>`
+Example: In keyboard input it is <em>not</em> always the case that...
+
+#### Emphasis (stronger)
+`<strong>`
+Example: You must <strong>absolutely not</strong> do that!
+
+#### New terms
+`<dfn id="def_[termName]" title="[termName]">`
+Example: Such sets of characters are also called <dfn id="def_[repertoire]" title="[repertoire]">repertoires</dfn>.
+
+#### Document titles
+`<cite>`
+Example: ...see <cite>Requirements for String Identity Matching</cite>.
+
+#### Key word for technical use
+`<code class="kw" translate="no">
+Example: The IANA <code class="kw" translate="no">charset</code> value
+
+
+
+(There are more like this at https://www.w3.org/International/i18n-activity/guidelines/editing#inline, including some suggestions for CSS styling.)
 
