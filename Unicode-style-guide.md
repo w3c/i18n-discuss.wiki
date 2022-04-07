@@ -146,7 +146,7 @@ Example: Such sets of characters are also called <dfn id="def_[repertoire]" titl
 Example: ...see <cite>Requirements for String Identity Matching</cite>.
 
 #### Key word for technical use
-`<code class="kw" translate="no">
+`<code class="kw" translate="no">`
 Example: The IANA <code class="kw" translate="no">charset</code> value
 
 
