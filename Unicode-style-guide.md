@@ -125,7 +125,7 @@ If you are making a large number of formatting changes to a page (such as removi
 
 ### Other inline markup
 
-No presentational elements (such as `<font>` tags or using tables for layout) should be used.  Keep the markup as simple and semantic as possible, and do all the presentational stuff in the CSS style sheet.
+No presentational elements (such as `<font>` tags or using tables for layout) should be used. No presentational attributes should be use either (eg. things like `border`, `align`, etc.). Keep the markup as simple and semantic as possible, and do all the presentational stuff in the CSS style sheet as far as possible.  If styling is needed that is absolutely idiosynchratic to a particular figure, table, etc. then use a `style` attribute on the relevant tag.
 
 The following markup is recommended for English pages.
 
