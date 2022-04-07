@@ -34,7 +34,11 @@ The main body is divided into sections, for each of which a heading is provided.
 
 The heading tag reflects the level of the section (ie. use h2 or h3 tags, etc. that show an explicit level). This helps for autogenerating the TOC, for checking structure, and for display in some editing environments.
 
-Example of 2 and 3 headings:
+All headings should be surrounded by a `<section>` tag, and all `<section>` tags should have a heading. This avoids warnings in the HTML5 validator.
+
+Do not supply number for section headings. These will be provided automatically by scripting, and will therefore always be in synch with changes to the page.
+
+Example of levels 2 and 3 headings:
 ```
 <section id="my_section_id">
 <h2>My_header_goes_here</h2>
