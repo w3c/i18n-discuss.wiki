@@ -18,7 +18,7 @@ These are already well-established generic styles which, in the Font Lister page
 
 **fangsong**<br>
 For Simplified Chinese. This style lies between Song and Kai. Fangsong is often used in literary works and ancient books, while Mainland China stipulates that the official documents of the government should use Fangsong in principle. Fangsong can also be used with other typefaces. It is commonly used in secondary titles and isolated paragraphs such as quotations or highlighted sentences.<br>
-Font lister examples: [SC](https://r12a.github.io/scripts/fontlist/index.html?script=hans#fangsong) • [TC](https://r12a.github.io/scripts/fontlist/index.html?script=hant#fangsong)
+Font lister examples: [SC](https://r12a.github.io/scripts/fontlist/index.html?script=hans#fangsong)
 
 
 **kai**<br>
