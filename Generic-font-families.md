@@ -12,7 +12,7 @@ The Font Lister page also includes other categories which are not in the propose
 The initial proposal for discussion is as follows:
 
 **serif**<br>
-**sans-serif**
+**sans-serif**<br>
 These are already well-established generic styles which, in the Font Lister page, are named 'modulated' and 'monoline', respectively.  In that page serif styles are also listed as 'Song' for Chinese (sometimes called 'Ming'), and 'Mincho' for Japanese. Sans-serif styles are also listed as 'Hei' or 'Gothic' for Chinese, Japanese & Korean.  The generic font names should continue to use serif and sans-serif for these CJK orthographies. These categories also include naskh fonts for the Arabic script.  Fonts that don't fall into one of the named categories that follow will fall under either serif or sans-serif categories.
 
 
