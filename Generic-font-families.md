@@ -1,3 +1,7 @@
+_Please raise comments on this wiki page by following [this link](https://github.com/w3c/i18n-discuss/issues/new?title=%5BGeneric%20font%20families%5D%20TITLE_GOES_HERE&body=Commenting%20on%20https%3A%2F%2Fgithub.com%2Fw3c%2Fi18n-discuss%2Fwiki%2FGeneric-font-families%0A%0A)._
+
+
+
 The following suggestions are based on a survey of over 800 fonts available on macOS and Windows11 platforms, Noto fonts, and SIL fonts at the [Font Lister](https://r12a.github.io/scripts/fontlist/) page. 
 
 That page groups font faces into categories which could be considered as an initial set of new generics in CSS.  The idea is that if you specify a generic font setting and there is a font on your system that belongs to that category, you would not want the fallback replacement font chosen by the browser to be from a different category.
