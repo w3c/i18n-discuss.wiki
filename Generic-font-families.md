@@ -6,6 +6,8 @@ The following suggestions are based on a survey of over 800 fonts available on m
 
 That page groups font faces into categories which could be considered as an initial set of new generics in CSS.  The idea is that if you specify a generic font setting and there is a font on your system that belongs to that category, you would not want the fallback replacement font chosen by the browser to be from a different category.
 
+Generic font choices apply in situations where your browser could cause readers problems if it falls back to a random font: either because different fonts are conventionally used to distinguish one part of text from another (eg. headings from body text,), or because the text may become unreadable with the wrong font (eg. non-nastaliq styles in Kashmir). It's more than just presentational preferences, and doesn't affect font styles within a given font, such as italic, bold, etc.
+
 The proposed initial categories are based only on the pre-installed (or in some cases downloadable) fonts on a Mac or Windows, plus Noto fonts (which are often also preloaded on an OS) because these are likely to be available to most people. 
 
 The Font Lister page also includes other categories which are not in the proposed list below, but which may not be worth standardising at this point, although it should always be possible to add new generic styles as our understanding of orthographic needs develops.  Such additions may be driven by examining fonts other than the sytem and Noto fonts under consideration here.
