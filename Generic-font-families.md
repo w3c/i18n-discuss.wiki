@@ -118,3 +118,43 @@ slanted: Titus Armenian, …<br>
 mool: Khmer Mool, …
 
 
+
+## Assigning fonts to generic categories
+
+The following are just my personal ideas about how to implement these new generic font families for users.
+
+My hope is that the browser implementers would set some default fonts for each generic (based on system fonts), but that users would be able to override those defaults and choose their own preferred font for use with a given generic. This could be exposed via settings, such as we already have for setting serif and sans-serif, etc preferences in the browser.
+
+The following picture shows my settings in Firefox for Latin text, and i could imagine just extending the select boxes to incorporate the new generics.  
+
+![80731874-6098a280-8b03-11ea-9bdd-89a4cc2e4a3d](https://github.com/w3c/i18n-discuss/assets/4839211/0104254e-7f55-47b5-a428-85f11f8f5d31)
+
+I would expect that there would be some location where the available generic font styles are listed.  This could be a registry, but it may be perfectly fine to just list them [in the CSS Fonts spec](https://drafts.csswg.org/css-fonts-4/#generic-font-families) as we do currently.
+
+
+
+
+## Links to CSS discussions
+
+The following is not an exhaustive list, but it points to a number of discussions on the CSS GitHub thread related to extending generic font families.
+
+- [Criteria for generic font families](https://github.com/w3c/csswg-drafts/issues/4910)
+- [generic font families may vs should map to multiple concrete font families](https://github.com/w3c/csswg-drafts/issues/5053)
+- [What does fangsong map to for non chinese text](https://github.com/w3c/csswg-drafts/issues/4425)
+- [Specify what generic font family maps to nastaliq](https://github.com/w3c/csswg-drafts/issues/4397)
+- [Selecting generic fallbacks](https://github.com/w3c/csswg-drafts/issues/8128)
+- [generic font families may vs should map to multiple concrete font families](https://github.com/w3c/csswg-drafts/issues/5053)
+- [The Cursive = Chinese Kaiti equivalent](https://github.com/w3c/csswg-drafts/issues/4606)
+- [Proposal for a new generic font family "Rounded"](https://github.com/w3c/csswg-drafts/issues/4605)
+- [Should we start a registry for additional generic fonts?](https://github.com/w3c/csswg-drafts/issues/4566)
+- [which generic in a font-family list influences system fallback?](https://github.com/w3c/csswg-drafts/issues/4562)
+- [How to add new generic font families](https://github.com/w3c/csswg-drafts/issues/6770) CLOSED
+- [Do generic fonts resolve to a single font face value?](https://github.com/w3c/csswg-drafts/issues/1736) CLOSED
+
+
+See also descriptions of generic font families [here](https://drafts.csswg.org/css-fonts-4/#generic-family-name-syntax) and [here](https://drafts.csswg.org/css-fonts-4/#generic-font-families) in the CSS Fonts spec Editor's Draft.
+
+
+
+
+
