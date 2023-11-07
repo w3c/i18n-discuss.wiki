@@ -57,6 +57,11 @@ The original style used for the Koran, but is not used for newspapers or officia
 Font lister examples: [Arabic](https://r12a.github.io/scripts/fontlist/index.html?script=arab#kufi)
 
 
+**rashi**<br>
+Hebrew. A typeface based on Sephardic semi-cursive handwriting and used for biblical commentaries.  Letters have a more rounded, almost cursive style, that contrasts with the main text, which uses the modern square script.<br>
+Font lister examples: [Hebrew](https://r12a.github.io/scripts/fontlist/index.html?script=hebr#rashi
+
+
 **syriac-estrangela**<br>
 This and the following two related categories identify visually distinct writing styles that occur within the same script and that are significantly different and intentionally selected for particular languages or applications. This division is much more important to get right than distinguishing between modulated and monoline styles, and so these three include all Syriac fonts. All ancient manuscripts used Estrangelo. West and East Syriac text uses it for headers, titles, and subtitles. It's also the current standard for Western scholarship.<br>
 Font lister examples: [Syriac](https://r12a.github.io/scripts/fontlist/index.html?script=syrc#syriac-estrangela)
@@ -83,7 +88,7 @@ Font lister examples: [Tai Tham](https://r12a.github.io/scripts/fontlist/index.h
 
 
 **slanted**<br>
-Used for normal text in scripts such as Tamil, Armenian, Khmer, and Hebrew.  This is not the same as obliqued text; it is applied to all the text, or to set off distinctive parts of the text.<br>
+Used for normal text in scripts such as Tamil, Armenian, and Khmer.  This is not the same as obliqued text; it is applied to all the text, or to set off distinctive parts of the text.<br>
 Font lister examples: [Armenian](https://r12a.github.io/scripts/fontlist/index.html?script=armn#slanted) • [Hebrew](https://r12a.github.io/scripts/fontlist/index.html?script=hebr#slanted) • [Tamil](https://r12a.github.io/scripts/fontlist/index.html?script=taml#slanted)
 
 
