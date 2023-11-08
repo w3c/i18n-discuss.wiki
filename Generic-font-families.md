@@ -89,7 +89,7 @@ Font lister examples: [Tai Tham](https://r12a.github.io/scripts/fontlist/index.h
 
 **slanted**<br>
 Used for normal text in scripts such as Tamil, Armenian, and Khmer.  This is not the same as obliqued text; it is applied to all the text, or to set off distinctive parts of the text.<br>
-Font lister examples: [Armenian](https://r12a.github.io/scripts/fontlist/index.html?script=armn#slanted) • [Hebrew](https://r12a.github.io/scripts/fontlist/index.html?script=hebr#slanted) • [Tamil](https://r12a.github.io/scripts/fontlist/index.html?script=taml#slanted)
+Font lister examples: [Armenian](https://r12a.github.io/scripts/fontlist/index.html?script=armn#slanted) • [Tamil](https://r12a.github.io/scripts/fontlist/index.html?script=taml#slanted)
 
 
 **mool**<br>
