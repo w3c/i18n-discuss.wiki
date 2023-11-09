@@ -59,7 +59,7 @@ Font lister examples: [Arabic](https://r12a.github.io/scripts/fontlist/index.htm
 
 **rashi**<br>
 Hebrew. A typeface based on Sephardic semi-cursive handwriting and used for biblical commentaries.  Letters have a more rounded, almost cursive style, that contrasts with the main text, which uses the modern square script.<br>
-Font lister examples: [Hebrew](https://r12a.github.io/scripts/fontlist/index.html?script=hebr#rashi
+Font lister examples: [Hebrew](https://r12a.github.io/scripts/fontlist/index.html?script=hebr#rashi)
 
 
 **syriac-estrangela**<br>
