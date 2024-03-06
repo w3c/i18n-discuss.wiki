@@ -107,6 +107,8 @@ A number of scripts have fonts with thicker and darker strokes than normal text.
 Font lister examples: [Arabic](https://r12a.github.io/scripts/fontlist/index.html?script=arab#heavy) • [Devanagri](https://r12a.github.io/scripts/fontlist/index.html?script=deva#heavy) • [Khmer](https://r12a.github.io/scripts/fontlist/index.html?script=khmr#heavy) • [Korean](https://r12a.github.io/scripts/fontlist/index.html?script=kore#heavy) • [Thai](https://r12a.github.io/scripts/fontlist/index.html?script=thai#heavy) etc.
 
 
+**Other styles that may be relevant**
+Hmong languages written in the Pollard script are generally written with an approach to tone and voicing that is different in the orthography of around 1936 (which is still in common use today), and the reformed orthography of 1988. See [examples](https://r12a.github.io/scripts/plrd/hmd#writingstyles).
 
 ## User installed fonts
 
