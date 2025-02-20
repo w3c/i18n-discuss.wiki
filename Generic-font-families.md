@@ -164,4 +164,12 @@ See also descriptions of generic font families [here](https://drafts.csswg.org/c
 
 
 
+## Other links
+
+- [The Contemporary Effects of Loops: Studying the implications of this unique feature of the Thai script](https://www.typotheque.com/research/effects-of-loops-in-thai#experiment-3-attitude-toward-the-loops)
+
+
+
+
+
 
