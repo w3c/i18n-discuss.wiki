@@ -33,7 +33,7 @@ Font lister examples: [SC](https://r12a.github.io/scripts/fontlist/index.html?sc
 
 
 **loopless**<br>
-Used for Thai.  Loopless is considered to be more contemporary and modern than looped fonts, and is mainly used for advertising and titling. The distinction doesn’t necessarily map to that of serif vs sans – Noto, for example, provides both serif and sans Thai font faces, but they both have loops. On the other hand, Neue Frutiger Thai offers traditional (looped) and modern (loopless) alternatives as part of the same font family (each with both regular, italic and bold substyles).<br>
+Used for Thai.  Loopless is considered to be more contemporary and modern than looped fonts, and is mainly used for advertising and titling. The distinction doesn’t necessarily map to that of serif vs sans – Noto, for example, provides both serif and sans Thai font faces, but they both have loops. (Noto also has a separate loopless font.) On the other hand, Neue Frutiger Thai offers traditional (looped) and modern (loopless) alternatives as part of the same font family (each with both regular, italic and bold substyles).<br>
 Font lister examples: [Thai](https://r12a.github.io/scripts/fontlist/index.html?script=thai#loopless)
 
 
